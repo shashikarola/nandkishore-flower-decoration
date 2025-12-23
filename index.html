@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nand Kishore Flower Decoration - Hyderabad</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        /* Animated Background Petals */
+        .petal {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(ellipse at center, #ff69b4 0%, #ff1493 100%);
+            border-radius: 50% 0 50% 0;
+            opacity: 0.6;
+            pointer-events: none;
+            z-index: 1;
+            animation: fall linear infinite;
+        }
+        
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) rotate(0deg);
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            animation: slideDown 0.5s ease-out;
+        }
+        
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            position: relative;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: white;
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, rgba(45, 80, 22, 0.85), rgba(74, 124, 44, 0.85)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%234a7c2c"/><stop offset="100%" style="stop-color:%232d5016"/></linearGradient></defs><rect fill="url(%23bg)" width="1200" height="600"/><circle fill="%23fff" opacity="0.08" cx="200" cy="150" r="80"/><circle fill="%23fff" opacity="0.08" cx="600" cy="300" r="120"/><circle fill="%23fff" opacity="0.08" cx="1000" cy="200" r="100"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 10rem 2rem 8rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            animation: shimmer 3s infinite;
+        }
+        
+        @keyframes shimmer {
+            100% { left: 100%; }
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: white;
+            color: #2d5016;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+        
+        .services {
+            background: linear-gradient(180deg, #f9f9f9 0%, #ffffff 100%);
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            color: #2d5016;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #2d5016, #4a7c2c);
+            border-radius: 2px;
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(74, 124, 44, 0.1), transparent);
+            transition: left 0.5s;
+        }
+        
+        .service-card:hover::before {
+            left: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(45, 80, 22, 0.2);
+        }
+        
+        .service-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.2) rotate(5deg);
+        }
+        
+        .service-card h3 {
+            color: #2d5016;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+        }
+        
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .view-work {
+            color: #4a7c2c;
+            font-size: 0.95rem;
+            margin-top: 1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover .view-work {
+            transform: translateX(5px);
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+        }
+        
+        .testimonial-slider {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .testimonial {
+            text-align: center;
+            padding: 2rem;
+            animation: fadeIn 0.5s;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .testimonial-text {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .testimonial-rating {
+            color: #ffd700;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .slider-dots {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.4);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+        
+        /* Stats Section */
+        .stats {
+            background: #f9f9f9;
+            padding: 4rem 2rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .stat-item {
+            text-align: center;
+            animation: countUp 2s ease-out;
+        }
+        
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #2d5016;
+            display: block;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+        
+        .order-section {
+            background: linear-gradient(180deg, #ffffff 0%, #f9f9f9 100%);
+        }
+        
+        .order-form {
+            max-width: 700px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.7rem;
+            color: #2d5016;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #4a7c2c;
+            box-shadow: 0 0 0 4px rgba(74, 124, 44, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .pincode-status {
+            margin-top: 0.7rem;
+            font-size: 0.95rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .pincode-status.valid {
+            color: #2d5016;
+        }
+        
+        .pincode-status.invalid {
+            color: #c41e3a;
+        }
+        
+        footer {
+            background: linear-gradient(135deg, #2d5016 0%, #1a3010 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            transition: transform 0.3s;
+        }
+        
+        .contact-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 70px;
+            height: 70px;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 40px;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.15);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+            animation: none;
+        }
+        
+        .whatsapp-btn {
+            background-color: #25d366;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-btn:hover {
+            background-color: #128c7e;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.95);
+            overflow-y: auto;
+            animation: fadeIn 0.3s;
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 2rem auto;
+            padding: 0;
+            width: 90%;
+            max-width: 1200px;
+            border-radius: 25px;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: slideUp 0.4s;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .modal-header {
+            background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 25px 25px 0 0;
+            position: relative;
+        }
+        
+        .modal-header h2 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        
+        .close {
+            position: absolute;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-size: 3rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .close:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-50%) rotate(90deg);
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            padding: 2.5rem;
+        }
+        
+        .gallery-item {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: all 0.4s;
+            cursor: pointer;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05) translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-caption {
+            padding: 1.3rem;
+            background: #f9f9f9;
+            text-align: center;
+            font-weight: bold;
+            color: #2d5016;
+            font-size: 1.05rem;
+        }
+        
+        .promo-banner {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .promo-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.1) 10px,
+                rgba(255,255,255,0.1) 20px
+            );
+            animation: slide 20s linear infinite;
+        }
+        
+        @keyframes slide {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+        
+        .promo-text {
+            position: relative;
+            z-index: 1;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .logo {
+                font-size: 1.4rem;
+            }
+            
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated petals -->
+    <div id="petals-container"></div>
+
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+        <div class="promo-text">🎉 Special Offer: 15% OFF on Wedding Bookings this Month! 🎉</div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">🌸 Nand Kishore Flower Decoration</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#order">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Nand Kishore Flower Decoration</h1>
+        <p>Creating Magical Moments Across Hyderabad ✨</p>
+        <div class="hero-buttons">
+            <a href="#order" class="btn">📅 Book Now</a>
+            <a href="https://wa.me/918309499787?text=Hi!%20I'm%20interested%20in%20flower%20decoration%20services" class="whatsapp-btn">
+                <span style="font-size: 1.5rem;">💬</span> WhatsApp Us
+            </a>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">1000+</span>
+                <span class="stat-label">Events Decorated</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Wedding Mandaps</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">5⭐</span>
+                <span class="stat-label">Customer Rating</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Transforming spaces into unforgettable experiences</p>
+            <div class="services-grid">
+                <div class="service-card" onclick="openGallery('wedding')">
+                    <div class="service-icon">💐</div>
+                    <h3>Wedding Decoration</h3>
+                    <p>Complete wedding decor with stunning floral arrangements for your special day. From mandaps to entrances, we create magic.</p>
+                    <p class="view-work">View Our Work →</p>
+                </div>
+                <div class="service-card" onclick="openGallery('event')">
+                    <div class="service-icon">🎉</div>
+                    <h3>Event Decoration</h3>
+                    <p>Birthday parties, anniversaries, corporate events - we bring your celebration to life with beautiful flowers.</p>
+                    <p class="view-work">View Our Work →</p>
+                </div>
+                <div class="service-card" onclick="openGallery('home')">
+                    <div class="service-icon">🏠</div>
+                    <h3>Home Decoration</h3>
+                    <p>Fresh flowers and elegant arrangements that brighten your home and lift your spirits every day.</p>
+                    <p class="view-work">View Our Work →</p>
+                </div>
+                <div class="service-card" onclick="openGallery('festival')">
+                    <div class="service-icon">🎊</div>
+                    <h3>Festival Decoration</h3>
+                    <p>Traditional and contemporary designs for Diwali, Ganesh Chaturthi, and all festive occasions.</p>
+                    <p class="view-work">View Our Work →</p>
+                </div>
+                <div class="service-card" onclick="openGallery('corporate')">
+                    <div class="service-icon">🏢</div>
+                    <h3>Corporate Events</h3>
+                    <p>Professional floral decor that impresses clients and elevates your corporate functions.</p>
+                    <p class="view-work">View Our Work →</p>
+                </div>
+                <div class="service-card" onclick="openGallery('bouquet')">
+                    <div class="service-icon">💝</div>
+                    <h3>Custom Bouquets</h3>
+                    <p>Personalized flower arrangements that express your emotions perfectly for any occasion.</p>
+                    <p class="view-work">View Our Work →</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">What Our Clients Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial" id="testimonial-content">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Absolutely stunning decoration for our wedding! Every detail was perfect. Highly recommend Evergreen!"</p>
+                    <p class="testimonial-author">- Priya & Rahul</p>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="showTestimonial(0)"></span>
+                    <span class="dot" onclick="showTestimonial(1)"></span>
+                    <span class="dot" onclick="showTestimonial(2)"></span>
+                    <span class="dot" onclick="showTestimonial(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="galleryTitle">Our Work</h2>
+                <span class="close" onclick="closeGallery()">&times;</span>
+            </div>
+            <div id="galleryContent" class="gallery"></div>
+        </div>
+    </div>
+
+    <section id="order" class="order-section">
+        <div class="container">
+            <h2 class="section-title">Place Your Order</h2>
+            <p class="section-subtitle">Let's create something beautiful together</p>
+            <form class="order-form" id="orderForm">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="pincode">Pincode *</label>
+                    <input type="text" id="pincode" pattern="[0-9]{6}" maxlength="6" placeholder="Enter 6-digit pincode" required>
+                    <div class="pincode-status" id="pincodeStatus"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Complete Address *</label>
+                    <textarea id="address" rows="3" required placeholder="Enter your complete delivery address"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Required *</label>
+                    <select id="service" required>
+                        <option value="">Select a service</option>
+                        <option value="wedding">Wedding Decoration</option>
+                        <option value="event">Event Decoration</option>
+                        <option value="home">Home Decoration</option>
+                        <option value="festival">Festival Decoration</option>
+                        <option value="corporate">Corporate Event</option>
+                        <option value="bouquet">Custom Bouquet</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Preferred Date *</label>
+                    <input type="date" id="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="details">Additional Details</label>
+                    <textarea id="details" rows="4" placeholder="Tell us about your requirements, budget, theme, color preferences, etc."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="images">Upload Reference Images (Optional)</label>
+                    <input type="file" id="images" accept="image/*" multiple style="padding: 0.5rem;">
+                    <small style="display: block; margin-top: 0.5rem; color: #666;">You can upload multiple images showing your inspiration or venue</small>
+                    <div id="imagePreview" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 1rem; margin-top: 1rem;"></div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="imageDescription">Image Description (Optional)</label>
+                    <textarea id="imageDescription" rows="2" placeholder="Describe what you want based on the images you uploaded"></textarea>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%; font-size: 1.1rem;">Submit Order Request 🌸</button>
+            </form>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3 style="font-size: 2rem; margin-bottom: 1rem;">Contact Us</h3>
+        <div class="contact-info">
+            <div class="contact-item">
+                <span style="font-size: 1.5rem;">📞</span>
+                <span>+91-8309499787 / 9032568233</span>
+            </div>
+            <div class="contact-item">
+                <span style="font-size: 1.5rem;">📧</span>
+                <span>info@nandkishoreflowers.com</span>
+            </div>
+            <div class="contact-item">
+                <span style="font-size: 1.5rem;">📍</span>
+                <span>Hyderabad, Telangana</span>
+            </div>
+        </div>
+        <p style="margin-top: 2.5rem; opacity: 0.8;">© 2024 Nand Kishore Flower Decoration. All rights reserved.</p>
+    </footer>
+    
+    <a href="https://wa.me/918309499787?text=Hi!%20I'm%20interested%20in%20flower%20decoration%20services" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        💬
+    </a>
+
+    <script>
+        // Create animated petals
+        function createPetals() {
+            const container = document.getElementById('petals-container');
+            for (let i = 0; i < 15; i++) {
+                const petal = document.createElement('div');
+                petal.className = 'petal';
+                petal.style.left = Math.random() * 100 + 'vw';
+                petal.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                petal.style.animationDelay = Math.random() * 5 + 's';
+                container.appendChild(petal);
+            }
+        }
+        createPetals();
+
+        // ============================================================
+        // 📸 WEDDING DECORATION IMAGES - PASTE YOUR GOOGLE DRIVE LINKS HERE
+        // ============================================================
+        // HOW TO GET DIRECT IMAGE LINKS:
+        // 1. Open your Google Drive folder
+        // 2. Right-click on each image → "Get link" → Set to "Anyone with the link"
+        // 3. Copy the FILE_ID from the link (the long code between /d/ and /view)
+        // 4. Replace YOUR_FILE_ID below with your actual file IDs
+        // 
+        // Format: https://drive.google.com/uc?export=view&id=YOUR_FILE_ID
+        // ============================================================
+        
+        const galleries = {
+            wedding: [
+                // REPLACE THESE PLACEHOLDER IMAGES WITH YOUR GOOGLE DRIVE LINKS
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID_1', 
+                    caption: 'Elegant Wedding Stage Decoration' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID_2', 
+                    caption: 'Beautiful Mandap Setup' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID_3', 
+                    caption: 'Grand Entrance Arch' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID_4', 
+                    caption: 'Reception Table Decor' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID_5', 
+                    caption: 'Floral Centerpieces' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FILE_ID_6', 
+                    caption: 'Bridal Seating Area' 
+                },
+                // ADD MORE WEDDING IMAGES HERE - JUST COPY THE FORMAT ABOVE
+            ],
+            
+            // ============================================================
+            // 🎉 EVENT DECORATION IMAGES
+            // ============================================================
+            event: [
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_EVENT_FILE_ID_1', 
+                    caption: 'Birthday Party Decoration' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_EVENT_FILE_ID_2', 
+                    caption: 'Anniversary Setup' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_EVENT_FILE_ID_3', 
+                    caption: 'Baby Shower Decor' 
+                },
+                // ADD MORE EVENT IMAGES HERE
+            ],
+            
+            // ============================================================
+            // 🏠 HOME DECORATION IMAGES
+            // ============================================================
+            home: [
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_HOME_FILE_ID_1', 
+                    caption: 'Elegant Living Room Setup' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_HOME_FILE_ID_2', 
+                    caption: 'Dining Table Centerpiece' 
+                },
+                // ADD MORE HOME IMAGES HERE
+            ],
+            
+            // ============================================================
+            // 🎊 FESTIVAL DECORATION IMAGES
+            // ============================================================
+            festival: [
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FESTIVAL_FILE_ID_1', 
+                    caption: 'Diwali Decoration' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_FESTIVAL_FILE_ID_2', 
+                    caption: 'Ganesh Chaturthi Setup' 
+                },
+                // ADD MORE FESTIVAL IMAGES HERE
+            ],
+            
+            // ============================================================
+            // 🏢 CORPORATE EVENT IMAGES
+            // ============================================================
+            corporate: [
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_CORPORATE_FILE_ID_1', 
+                    caption: 'Corporate Conference' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_CORPORATE_FILE_ID_2', 
+                    caption: 'Office Celebration' 
+                },
+                // ADD MORE CORPORATE IMAGES HERE
+            ],
+            
+            // ============================================================
+            // 💝 CUSTOM BOUQUET IMAGES
+            // ============================================================
+            bouquet: [
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_BOUQUET_FILE_ID_1', 
+                    caption: 'Premium Rose Bouquet' 
+                },
+                { 
+                    url: 'https://drive.google.com/uc?export=view&id=YOUR_BOUQUET_FILE_ID_2', 
+                    caption: 'Mixed Flower Arrangement' 
+                },
+                // ADD MORE BOUQUET IMAGES HERE
+            ]
+        };
+
+        function openGallery(type) {
+            const modal = document.getElementById('galleryModal');
+            const title = document.getElementById('galleryTitle');
+            const content = document.getElementById('galleryContent');
+            
+            const titles = {
+                wedding: 'Wedding Decoration Gallery',
+                event: 'Event Decoration Gallery',
+                home: 'Home Decoration Gallery',
+                festival: 'Festival Decoration Gallery',
+                corporate: 'Corporate Event Gallery',
+                bouquet: 'Custom Bouquet Gallery'
+            };
+            
+            title.textContent = titles[type];
+            content.innerHTML = '';
+            
+            galleries[type].forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'gallery-item';
+                div.innerHTML = `
+                    <img src="${item.url}" alt="${item.caption}">
+                    <div class="gallery-caption">${item.caption}</div>
+                `;
+                content.appendChild(div);
+            });
+            
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeGallery() {
+            document.getElementById('galleryModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('galleryModal');
+            if (event.target == modal) {
+                closeGallery();
+            }
+        }
+
+        // Testimonials
+        const testimonials = [
+            {
+                rating: '⭐⭐⭐⭐⭐',
+                text: 'Absolutely stunning decoration for our wedding! Every detail was perfect. Highly recommend Nand Kishore!',
+                author: '- Priya & Rahul'
+            },
+            {
+                rating: '⭐⭐⭐⭐⭐',
+                text: 'Best flower decoration service in Hyderabad! Professional team and beautiful arrangements for our daughter\'s birthday.',
+                author: '- Anjali Sharma'
+            },
+            {
+                rating: '⭐⭐⭐⭐⭐',
+                text: 'They transformed our corporate event into something magical. Highly professional and creative!',
+                author: '- Tech Solutions Inc.'
+            },
+            {
+                rating: '⭐⭐⭐⭐⭐',
+                text: 'Amazing Diwali decoration for our home! Fresh flowers and beautiful rangoli. Will book again next year!',
+                author: '- Ramesh Kumar'
+            }
+        ];
+
+        let currentTestimonial = 0;
+
+        function showTestimonial(index) {
+            currentTestimonial = index;
+            const content = document.getElementById('testimonial-content');
+            const dots = document.querySelectorAll('.dot');
+            
+            content.innerHTML = `
+                <div class="testimonial-rating">${testimonials[index].rating}</div>
+                <p class="testimonial-text">${testimonials[index].text}</p>
+                <p class="testimonial-author">${testimonials[index].author}</p>
+            `;
+            
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+        }
+
+        // Auto-rotate testimonials
+        setInterval(() => {
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+            showTestimonial(currentTestimonial);
+        }, 5000);
+
+        // Pincode validation
+        const hyderabadPincodes = [];
+        for (let i = 500001; i <= 500100; i++) hyderabadPincodes.push(i.toString());
+        for (let i = 501101; i <= 501511; i++) hyderabadPincodes.push(i.toString());
+        
+        const pincodeInput = document.getElementById('pincode');
+        const pincodeStatus = document.getElementById('pincodeStatus');
+        
+        pincodeInput.addEventListener('input', function(e) {
+            const pincode = e.target.value;
+            
+            if (pincode.length === 6) {
+                if (hyderabadPincodes.includes(pincode)) {
+                    pincodeStatus.innerHTML = '<span>✓</span> We deliver to this area!';
+                    pincodeStatus.className = 'pincode-status valid';
+                } else {
+                    pincodeStatus.innerHTML = '<span>✗</span> Sorry, we currently serve only Hyderabad';
+                    pincodeStatus.className = 'pincode-status invalid';
+                }
+            } else {
+                pincodeStatus.textContent = '';
+            }
+        });
+        
+        // Image upload preview
+        const imageInput = document.getElementById('images');
+        const imagePreview = document.getElementById('imagePreview');
+        let uploadedImages = [];
+
+        imageInput.addEventListener('change', function(e) {
+            const files = Array.from(e.target.files);
+            imagePreview.innerHTML = '';
+            uploadedImages = [];
+            
+            files.forEach((file, index) => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    
+                    reader.onload = function(event) {
+                        uploadedImages.push({
+                            name: file.name,
+                            data: event.target.result
+                        });
+                        
+                        const div = document.createElement('div');
+                        div.style.position = 'relative';
+                        div.innerHTML = `
+                            <img src="${event.target.result}" 
+                                 style="width: 100%; height: 100px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);"
+                                 alt="Preview ${index + 1}">
+                            <button type="button" 
+                                    onclick="removeImage(${index})"
+                                    style="position: absolute; top: 5px; right: 5px; background: #c41e3a; color: white; border: none; border-radius: 50%; width: 25px; height: 25px; cursor: pointer; font-size: 14px; line-height: 1;">×</button>
+                        `;
+                        imagePreview.appendChild(div);
+                    };
+                    
+                    reader.readAsDataURL(file);
+                }
+            });
+        });
+
+        window.removeImage = function(index) {
+            uploadedImages.splice(index, 1);
+            const dt = new DataTransfer();
+            Array.from(imageInput.files).forEach((file, i) => {
+                if (i !== index) dt.items.add(file);
+            });
+            imageInput.files = dt.files;
+            
+            // Trigger change event to refresh preview
+            imageInput.dispatchEvent(new Event('change'));
+        };
+
+        // Form submission
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const pincode = document.getElementById('pincode').value;
+            
+            if (!hyderabadPincodes.includes(pincode)) {
+                alert('Sorry, we currently deliver only in Hyderabad. Please check your pincode.');
+                return;
+            }
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                pincode: pincode,
+                address: document.getElementById('address').value,
+                service: document.getElementById('service').value,
+                date: document.getElementById('date').value,
+                details: document.getElementById('details').value,
+                imageDescription: document.getElementById('imageDescription').value,
+                imagesCount: uploadedImages.length
+            };
+            
+            let message = `New Order Request:%0a%0aName: ${formData.name}%0aPhone: ${formData.phone}%0aEmail: ${formData.email}%0aPincode: ${formData.pincode}%0aAddress: ${formData.address}%0aService: ${formData.service}%0aDate: ${formData.date}%0aDetails: ${formData.details}`;
+            
+            if (formData.imageDescription) {
+                message += `%0aImage Description: ${formData.imageDescription}`;
+            }
+            
+            if (uploadedImages.length > 0) {
+                message += `%0a%0a📸 ${uploadedImages.length} reference image(s) uploaded. Customer will send them separately.`;
+            }
+            
+            window.open(`https://wa.me/918309499787?text=${message}`, '_blank');
+            
+            if (uploadedImages.length > 0) {
+                alert('Thank you! 🌸 Please send your reference images through WhatsApp after confirming your order.');
+            } else {
+                alert('Thank you! 🌸 We will contact you shortly to discuss your requirements.');
+            }
+            
+            this.reset();
+            pincodeStatus.textContent = '';
+        });
+        
+        // Set minimum date to today
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('date').setAttribute('min', today);
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
